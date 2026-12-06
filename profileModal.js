@@ -23,7 +23,7 @@ const PROFILE_LOGOS = [
   { file: 'logo_p_1.webp', alt: '取引先ロゴ：日本マイクロソフト', pageSlug: 'ejic' },
   { file: 'logo_p_2.webp', alt: '取引先ロゴ：株式会社MuuMu', pageSlug: 'deteqle' },
   { file: 'logo_p_3.webp', alt: '取引先ロゴ：IVS株式会社', pageSlug: 'others', sectionId: 'ivs' },
-  { file: 'logo_p_4.webp', alt: '取引先ロゴ：StudioZ株式会社', pageSlug: 'others', sectionId: 'earn-poker' }
+  { file: 'logo_p_4.webp', alt: '取引先ロゴ：StudioZ株式会社' }
 ];
 
 const PROFILE_CONTACT_EMAIL = 'me@shuntofujii.com';

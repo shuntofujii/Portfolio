@@ -1268,45 +1268,6 @@
         },
         {
           "type": "sectionTitle",
-          "text": "EARN POKER",
-          "description": "Web3×ポーカーのプロジェクト「EARN POKER」の解説動画を制作しました。"
-        },
-        {
-          "type": "video",
-          "file": "EARNPOKER_m_1.webm"
-        },
-        {
-          "type": "sectionMeta",
-          "items": [
-            {
-              "label": "Client",
-              "value": "StudioZ株式会社",
-              "icon": "https://assets.shuntofujii.com/icons/client.svg?v=202608081132"
-            },
-            {
-              "label": "Domain",
-              "value": "Mobile App",
-              "icon": "https://assets.shuntofujii.com/icons/domain.svg?v=202608081132"
-            },
-            {
-              "label": "Year",
-              "value": "2025",
-              "icon": "https://assets.shuntofujii.com/icons/year.svg?v=202608081132"
-            },
-            {
-              "label": "Disciplines",
-              "value": "Product Video",
-              "icon": "https://assets.shuntofujii.com/icons/focus.svg?v=202608081132"
-            },
-            {
-              "label": "Toolkits",
-              "value": "After Effects / Illustrator",
-              "icon": "https://assets.shuntofujii.com/icons/toolkits.svg?v=202608081132"
-            }
-          ]
-        },
-        {
-          "type": "sectionTitle",
           "text": "YOKOLAB",
           "description": "横瀬町が主催するイベント「よこらぼ大会議2024」のダイジェストムービーを制作しました。"
         },
